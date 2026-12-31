@@ -1,0 +1,41 @@
+RTT_round,cwnd_MSS,event
+1,11.0,additive increase
+2,12.0,additive increase
+3,13.0,additive increase
+4,14.0,additive increase
+5,15.0,additive increase
+6,16.0,additive increase
+7,17.0,additive increase
+8,18.0,additive increase
+9,19.0,additive increase
+10,20.0,additive increase
+11,21.0,additive increase
+12,10.5,packet loss: halve cwnd
+13,11.5,additive increase
+14,12.5,additive increase
+15,13.5,additive increase
+16,14.5,additive increase
+17,15.5,additive increase
+18,16.5,additive increase
+19,17.5,additive increase
+20,18.5,additive increase
+21,19.5,additive increase
+22,20.5,additive increase
+23,21.5,additive increase
+24,22.5,additive increase
+25,11.25,packet loss: halve cwnd
+26,12.25,additive increase
+27,13.25,additive increase
+28,14.25,additive increase
+29,15.25,additive increase
+30,16.25,additive increase
+31,17.25,additive increase
+32,18.25,additive increase
+33,19.25,additive increase
+34,9.625,packet loss: halve cwnd
+35,10.625,additive increase
+36,11.625,additive increase
+37,12.625,additive increase
+38,13.625,additive increase
+39,14.625,additive increase
+40,15.625,additive increase

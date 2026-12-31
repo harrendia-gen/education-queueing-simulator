@@ -1,0 +1,5 @@
+method,average_bitrate_Mbps,total_rebuffering_s,quality_switches,illustrative_QoE_objective
+Fixed 2 Mbps,2.0,0.0,0,20.0
+Fixed 4 Mbps,4.0,10.0,0,0.0
+Throughput-based ABR,2.75,0.0,6,24.5
+Buffer-aware ABR,2.55,0.0,8,21.5

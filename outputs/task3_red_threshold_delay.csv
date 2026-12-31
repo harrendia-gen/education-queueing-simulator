@@ -1,0 +1,7 @@
+configuration,threshold,queue_packets,estimated_delay_ms
+RED-A,min,30,1.6
+RED-A,max,100,5.333333333333333
+RED-B,min,50,2.6666666666666665
+RED-B,max,150,8.0
+RED-C,min,80,4.266666666666667
+RED-C,max,250,13.333333333333334

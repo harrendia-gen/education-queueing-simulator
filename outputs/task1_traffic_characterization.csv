@@ -1,0 +1,4 @@
+traffic,rate_Mbps,arrival_pattern,burstiness,delay_sensitivity,reliability
+Interactive,20,Request-response; short flows,"Bursty around login, quiz and class interaction",High,High; requests and submissions should complete
+Video,80,Sustained streaming plus segment bursts,Moderate to high,High for live class; moderate for VOD,Continuity important; limited loss tolerated
+Bulk/Data,30,File transfers and background uploads,"Bursty, often long-lived",Low to moderate,High completeness; delay tolerant

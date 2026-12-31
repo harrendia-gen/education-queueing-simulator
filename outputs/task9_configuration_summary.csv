@@ -1,0 +1,7 @@
+configuration,mean_score_across_conditions
+S1 Baseline,73.1468253968254
+S2 Transport optimization,77.1468253968254
+S3 Application optimization,77.43253968253968
+S4 Joint optimization,84.43253968253968
+S5 Explicit feedback,82.43253968253968
+S6 Rate-based intelligence,82.1468253968254

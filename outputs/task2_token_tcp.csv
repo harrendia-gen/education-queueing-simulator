@@ -1,0 +1,11 @@
+metric,value,unit
+Token generation rate,120.0,Mbps
+Peak sending rate,180.0,Mbps
+Maximum burst duration at peak rate,0.26666666666666666,seconds
+Bucket burst capacity,2.0,MB
+Bandwidth-delay product,6.0,Mbit
+Bandwidth-delay product,0.75,MB
+Initial congestion window,14600.0,bytes
+Initial TCP sending rate (10 MSS / RTT),2.92,Mbps
+Fair-share throughput per flow,1.5,Mbps
+CWND for fair-share throughput,7500.0,bytes

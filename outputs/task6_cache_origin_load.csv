@@ -1,0 +1,5 @@
+cache_hit_ratio,request_rate,origin_request_rate
+0.3,80,56.0
+0.5,80,40.0
+0.75,80,20.0
+0.95,80,4.0000000000000036
